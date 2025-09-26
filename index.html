@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noor Zhara Omar - Personal Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <h1>Noor Zhara Omar</h1>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <img src="noor.jpg" alt="Profile photo of Noor Zhara Omar" class="profile-img">
+            <h2>Hello, I'm <span class="highlight">Noor Zhara Omar</span></h2>
+            <p>A 4th-year BS Information Technology student at Ateneo de Zamboanga University. I am passionate about technology, eager to learn new skills, and motivated to grow both as a student and future IT professional.</p>
+            <a href="#projects" class="btn">View My Projects</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Skills</h3>
+                    <ul>
+                        <li>Programming Languages: HTML, CSS, JavaScript, PHP</li>
+                        <li>Tools & Platforms: Git/GitHub, Visual Studio Code, Figma, Canva, Adobe Lightroom</li>
+                        <li>Core Strengths: Adaptability, willingness to learn, attention to detail, communication</li>
+                    </ul>
+                </div>
+                <div class="about-text">
+                    <h3>Hobbies</h3>
+                    <ul>
+                        <li>Playing instruments (flute and guitar)</li>
+                        <li>Listening to music</li>
+                        <li>Cooking and trying new recipes</li>
+                        <li>Cleaning and organizing</li>
+                        <li>Watching anime</li>
+                        <li>Reading books</li>
+                        <li>Editing photos with Lightroom</li>
+                    </ul>
+                </div>
+                <div class="about-text">
+                    <h3>Interests</h3>
+                    <ul>
+                        <li>Learning new languages alongside technology</li>
+                        <li>Exploring photography and photo editing</li>
+                        <li>Developing skills in front-end design for websites and applications</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects / Works</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>IT.311 - Integrative Programming and Technologies (Midterm Project)</h3>
+                    <p>A collaborative project integrating various programming technologies to solve real-world IT challenges. Focused on full-stack development using HTML, CSS, JavaScript, and PHP.</p>
+                    <div class="project-images">
+                        <img src="1.png" alt="Screenshot 1 of IT.311 project - Overview interface" loading="lazy">
+                        <img src="2.png" alt="Screenshot 2 of IT.311 project - Feature demonstration" loading="lazy">
+                        <img src="3.png" alt="Screenshot 3 of IT.311 project - Backend integration" loading="lazy">
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>CIT.009 – ADZU Lantaka Inventory System</h3>
+                    <p>An inventory management system for Ateneo de Zamboanga University, built to track assets efficiently. Utilized database integration and user-friendly interfaces with PHP and JavaScript.</p>
+                    <div class="project-images">
+                        <img src="4.png" alt="Screenshot 1 of CIT.009 Inventory System - Dashboard" loading="lazy">
+                        <img src="5.png" alt="Screenshot 2 of CIT.009 Inventory System - Asset tracking" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Info</h2>
+            <p>Let's connect! Reach out via social media or email.</p>
+            <div class="contact-links">
+                <a href="https://www.facebook.com/noorzahra.omar" target="_blank" class="contact-link">
+                    <i class="fab fa-facebook"></i> Facebook
+                </a>
+                <a href="https://www.instagram.com/im.courtney__/" target="_blank" class="contact-link">
+                    <i class="fab fa-instagram"></i> Instagram
+                </a>
+                <a href="https://github.com/nz-omar" target="_blank" class="contact-link">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+                <a href="mailto:noorzharaomar05@gmail.com" class="contact-link">
+                    <i class="fas fa-envelope"></i> Email: noorzharaomar05@gmail.com
+                </a>
+            </div>
+            <form id="contactForm" action="mailto:noorzharaomar05@gmail.com" method="post" enctype="text/plain">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+<footer>
+        <div class="container">
+            <p>&copy; 2025 Noor Zhara Omar. All rights reserved.</p>
+        </div>
+    </footer>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
